@@ -1,0 +1,20 @@
+# Changelog
+
+What changed in each version.
+## 1.0.0
+
+- The first public package, from a signed repository. Deck Minute finds and installs its own updates.
+- A package file also knows the repository, so a copy installed from it can update too.
+
+## 0.9.1
+
+- Settings show the version and have a button that looks for updates.
+- Lutris games appear in the library and in storage.
+- One button installs an app. Every app has a text on what it is good for.
+- 30 more apps, among them Wine, which starts with its file manager.
+- The app shows progress wherever it waits.
+- Fixes from a security review.
+
+## 0.9.0
+
+- The first package that was installed on a Steam Deck.
