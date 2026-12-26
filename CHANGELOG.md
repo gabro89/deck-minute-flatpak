@@ -5,6 +5,7 @@ What changed in each version.
 
 - The first public package, from a signed repository. Deck Minute finds and installs its own updates.
 - A package file also knows the repository, so a copy installed from it can update too.
+- The separate emulators left the list, because EmuDeck installs them. Emulators you already have stay on the device.
 
 ## 0.9.1
 
