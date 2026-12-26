@@ -1,0 +1,9 @@
+[Flatpak Ref]
+Title=Deck Minute
+Name=io.github.gabro89.DeckMinute
+Branch=master
+Url=https://gabro89.github.io/deck-minute-flatpak/repo/
+SuggestRemoteName=deck-minute
+RuntimeRepo=https://dl.flathub.org/repo/flathub.flatpakrepo
+IsRuntime=false
+GPGKey=mDMEazAHQRYJKwYBBAHaRw8BAQdA0G2dYoeUiUcVlOfWFHL1qP8LZBQ2/kITibaF2Mwjw3C0FERlY2sgTWludXRlIHBhY2thZ2VziJAEExYIADgWIQSVjW3trFaJJX1Vcu78U2RsIzfuhgUCazAHQQIbAwULCQgHAgYVCgkICwIEFgIDAQIeAQIXgAAKCRD8U2RsIzfuhidSAP42UzsPnDjHjnSDpy6eF7h4Wj/21jRmKhKErcra1gIaFwD+P2j5X9SbiSFmrL5kWQ8S0KrY6HvmOyEsp3iSX5S5oQo=
