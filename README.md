@@ -23,8 +23,9 @@ If you have a copy from before 1.0, remove it first with `flatpak uninstall --us
 - **Apps.** Install apps from Flathub from a list, or pick several. They install one after another, and you can pause, retry, update and remove. Every app has a short text on what it is good for.
 - **Profiles.** Save the apps you want on every device, and export the list as a file.
 - **Games.** Steam, Epic, GOG and Lutris games in one list, also on a microSD card. Change the Proton version and launch options with a preview and a way back.
-- **Storage.** See what takes up space. Only shader caches and unused Flatpak parts can be deleted. Saves are never touched.
-- **Overview.** Battery, temperatures, memory, disks and updates.
+- **Storage.** See what takes up space. Only shader caches and unused Flatpak parts can be deleted. Cleaning never touches saves.
+- **Game saves.** Copies the saves of your games to a card and puts them back, with [Ludusavi](https://github.com/mtkennerly/ludusavi). The current save is copied first.
+- **Overview.** Battery, controller charge, temperatures, memory, disks and updates.
 - **Remote control.** Use it from a phone or PC on your network, after pairing. Off by default.
 - **Any input.** Touch, mouse, keyboard and gamepad, in Hungarian or English.
 
@@ -41,7 +42,7 @@ The pictures show sample data.
 ## Good to know
 
 - **Permissions.** Deck Minute runs the Flatpak of your system and reads your home folder, so the Flatpak sandbox does not limit it. It installs only apps from its own list, never asks for your password, and shows every change to a Steam or game file before it is made.
-- **Not tested in detail yet.** The package installs and starts on a Steam Deck. Gaming Mode with a gamepad, microSD cards, suspend and remote control from a real phone still need a detailed test.
+- **Not tested in detail yet.** The package installs and starts on a Steam Deck. Gaming Mode with a gamepad, microSD cards, game saves, suspend and remote control from a real phone still need a detailed test.
 - **This repository** holds only the signed packages. The source code is not public.
 
 ## Uninstall

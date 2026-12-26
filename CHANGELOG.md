@@ -1,6 +1,14 @@
 # Changelog
 
 What changed in each version.
+
+## 1.1.0
+
+- Storage can copy the saves of your games to the internal storage or a card, and put them back. The current save is copied first, so a restore can be undone. Ludusavi does the work.
+- RetroArch and RetroDECK are back in the list.
+- The overview shows the charge of a connected controller, when its driver reports it.
+- A connected controller is no longer mistaken for the battery of the Deck.
+
 ## 1.0.0
 
 - The first public package, from a signed repository. Deck Minute finds and installs its own updates.
